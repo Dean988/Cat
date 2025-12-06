@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐱 Cat Clicker - Moltiplica i Gatti!</title>
+    <meta name="description" content="Un gioco clicker dove i gatti si moltiplicano all'infinito. Evolvi i tuoi gatti e diventa il re dei gatti!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header Stats -->
+        <header class="header">
+            <div class="stat-box">
+                <span class="stat-label">🐱 Gatti</span>
+                <span class="stat-value" id="catCount">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">⚡ Per Click</span>
+                <span class="stat-value" id="catsPerClick">1</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-label">🔄 Per Secondo</span>
+                <span class="stat-value" id="catsPerSecond">0</span>
+            </div>
+            <div class="stat-box prestige-stat">
+                <span class="stat-label">⭐ Prestige</span>
+                <span class="stat-value" id="prestigePoints">0</span>
+            </div>
+        </header>
+
+        <!-- Main Game Area -->
+        <main class="game-area">
+            <!-- Click Area -->
+            <div class="click-section">
+                <h1 class="game-title">Cat Clicker</h1>
+                <div class="cat-container" id="catContainer">
+                    <div class="main-cat" id="mainCat">
+                        <span class="cat-emoji" id="catEmoji">🐱</span>
+                        <div class="cat-glow"></div>
+                    </div>
+                    <div class="floating-cats" id="floatingCats"></div>
+                </div>
+                <p class="click-instruction">Clicca il gatto per moltiplicarlo!</p>
+                
+                <!-- Prestige Button -->
+                <button class="prestige-btn" id="prestigeBtn" style="display: none;">
+                    ⭐ PRESTIGE (+<span id="prestigeGain">0</span> punti)
+                </button>
+            </div>
+
+            <!-- Side Panels -->
+            <div class="panels">
+                <!-- Evolutions Panel -->
+                <div class="panel evolutions-panel">
+                    <h2 class="panel-title">🧬 Evoluzioni</h2>
+                    <div class="evolutions-list" id="evolutionsList"></div>
+                </div>
+
+                <!-- Upgrades Panel -->
+                <div class="panel upgrades-panel">
+                    <h2 class="panel-title">⬆️ Upgrade</h2>
+                    <div class="upgrades-list" id="upgradesList"></div>
+                </div>
+
+                <!-- Auto Clickers Panel -->
+                <div class="panel autoclickers-panel">
+                    <h2 class="panel-title">🤖 Auto-Clicker</h2>
+                    <div class="autoclickers-list" id="autoclickersList"></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Achievements Bar -->
+        <div class="achievements-bar" id="achievementsBar">
+            <span class="achievement-label">🏆 Traguardi:</span>
+            <div class="achievements-list" id="achievementsList"></div>
+        </div>
+
+        <!-- Click Effects Container -->
+        <div class="click-effects" id="clickEffects"></div>
+
+        <!-- Toast Notifications -->
+        <div class="toast-container" id="toastContainer"></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
